@@ -1,0 +1,5 @@
+firmware/BeforeYouLeave/secrets.h
+*.bin
+*.elf
+*.map
+__pycache__/

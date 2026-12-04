@@ -1,0 +1,29 @@
+{
+  "rack-panel": {
+    "bounds_mm": [
+      150.0,
+      130.0,
+      4.0
+    ],
+    "volume_cm3": 57.64571769142288,
+    "watertight": true
+  },
+  "pointer-stock-horn-adapter": {
+    "bounds_mm": [
+      13.999917030334473,
+      48.0,
+      2.0
+    ],
+    "volume_cm3": 0.6457099293629401,
+    "watertight": true
+  },
+  "foot-print-two": {
+    "bounds_mm": [
+      59.0,
+      27.0,
+      8.0
+    ],
+    "volume_cm3": 9.239999988555908,
+    "watertight": true
+  }
+}
