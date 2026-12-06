@@ -9,7 +9,8 @@
     "output": "mounting.mp4",
     "original": "WhatsApp Video 2026-12-04 at 12.55.37 (1).mp4",
     "speed": 1.5,
-    "audio": "removed; visuals-only documentation"
+    "audio": "removed; visuals-only documentation",
+    "ending": "Trimmed before reaching toward camera"
   },
   {
     "output": "coat-scarf.mp4",
@@ -27,12 +28,14 @@
     "output": "coloring.mp4",
     "original": "WhatsApp Video 2026-12-04 at 12.55.37.mp4",
     "speed": 3,
-    "audio": "removed; visuals-only documentation"
+    "audio": "removed; visuals-only documentation",
+    "ending": "Trimmed before reaching toward camera"
   },
   {
     "output": "thread-attempt.mp4",
     "original": "WhatsApp Video 2026-12-04 at 12.55.38.mp4",
     "speed": 4,
-    "audio": "removed; visuals-only documentation"
+    "audio": "removed; visuals-only documentation",
+    "ending": "Trimmed before reaching toward camera"
   }
 ]
